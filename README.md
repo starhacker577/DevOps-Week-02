@@ -46,3 +46,9 @@ DevOps-Week-02/
 Tushar Sharma
 
 DevOps Internship - Week 02
+
+## Git Rebase Practice
+
+Git rebase moves or replays commits onto a new base commit to create a linear project history.
+
+This section was added on the feature/rebase-demo branch.
